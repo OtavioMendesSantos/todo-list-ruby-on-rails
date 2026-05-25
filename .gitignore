@@ -1,0 +1,39 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore Byebug history
+.byebug_history
+
+# Ignore the default SQLite database.
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/db/*.sqlite3-wal
+
+# Ignore auto-generated schema.rb or structure.sql if you prefer (usually kept)
+# /db/schema.rb
+
+# Ignore environment-specific files
+.env
+.env.*
+
+# Ignore IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore credentials and secrets
+/config/master.key
+/config/credentials/*.key
+
+# Ignore node_modules if using JS
+/node_modules
+/public/assets
+
+# Docker specific
+.dockerignore
